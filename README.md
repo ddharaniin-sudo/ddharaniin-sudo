@@ -25,20 +25,52 @@
 ---
 
 
+
+## 🛠️ Technical Skills
+
+### 👨‍💻 Programming Languages
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=java" />&nbsp;
+  <img src="https://skillicons.dev/icons?i=python" />&nbsp;
+  <img src="https://skillicons.dev/icons?i=javascript" />&nbsp;
+  <img src="https://skillicons.dev/icons?i=c" />
+</p>
+
+### 🎨 Frontend Development
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=html" />&nbsp;
+  <img src="https://skillicons.dev/icons?i=css" />&nbsp;
+  <img src="https://skillicons.dev/icons?i=react" />&nbsp;
+  <img src="https://skillicons.dev/icons?i=bootstrap" />
+</p>
+
+### ⚙️ Backend Development
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=spring" />&nbsp;
+  <img src="https://skillicons.dev/icons?i=nodejs" />&nbsp;
+  <img src="https://skillicons.dev/icons?i=flask" />
+</p>
+
+### 🗄️ Database Management
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=mysql" />&nbsp;
+  <img src="https://skillicons.dev/icons?i=mongodb" />&nbsp;
+  <img src="https://skillicons.dev/icons?i=sqlite" />
+</p>
+
 ### 🔧 Tools & Platforms
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=git" width="55" height="55" />
-  &nbsp;&nbsp;&nbsp;
-  <img src="https://skillicons.dev/icons?i=github" width="55" height="55" />
-  &nbsp;&nbsp;&nbsp;
-  <img src="https://skillicons.dev/icons?i=vscode" width="55" height="55" />
-  &nbsp;&nbsp;&nbsp;
-  <img src="https://skillicons.dev/icons?i=idea" width="55" height="55" />
-  &nbsp;&nbsp;&nbsp;
-  <img src="https://skillicons.dev/icons?i=postman" width="55" height="55" />
-  &nbsp;&nbsp;&nbsp;
-  <img src="https://skillicons.dev/icons?i=docker" width="55" height="55" />
+  <img src="https://skillicons.dev/icons?i=git" />&nbsp;
+  <img src="https://skillicons.dev/icons?i=github" />&nbsp;
+  <img src="https://skillicons.dev/icons?i=vscode" />&nbsp;
+  <img src="https://skillicons.dev/icons?i=idea" />&nbsp;
+  <img src="https://skillicons.dev/icons?i=postman" />&nbsp;
+  <img src="https://skillicons.dev/icons?i=docker" />
 </p>
 
 
