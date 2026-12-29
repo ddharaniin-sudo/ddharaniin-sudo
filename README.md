@@ -94,22 +94,8 @@ A personal portfolio website showcasing my profile, technical skills and develop
 
 <p align="center">
   <img
-    src="https://github-readme-stats.vercel.app/api?username=ddharaniin-sudo&show_icons=true&theme=tokyonight&hide_border=true"
-    alt="Dharani's GitHub Stats"
-    height="180"
-  />
-  <img
     src="https://github-readme-streak-stats.herokuapp.com/?user=ddharaniin-sudo&theme=tokyonight&hide_border=true"
-    alt="GitHub Streak"
-    height="180"
-  />
-</p>
-
-<p align="center">
-  <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=ddharaniin-sudo&layout=compact&theme=tokyonight&hide_border=true"
-    alt="Top Languages"
-    height="180"
+    alt="GitHub Contribution Streak"
   />
 </p>
 
