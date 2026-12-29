@@ -1,9 +1,9 @@
 # 👋 Hi, I'm Dharani D!
 
-<h3 align="center">💻 Software Systems Student | Full-Stack Developer | Tech Enthusiast\</h3>
+<h3 align="center">💻 Software Systems Student | Full-Stack Developer | Tech Enthusiast</h3>
 
-<p align="center">
-&#x20; <img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=00C9A7&center=true&vCenter=true&width=600&lines=Welcome+to+my+GitHub+Profile!;Java+%7C+Python+%7C+JavaScript;React.js+%7C+Spring+Boot+%7C+MySQL;Building+Projects+and+Learning+Every+Day](https://readme-typing-svg.demolab.com?font=Fira+Code\&size=22\&duration=3000\&pause=1000\&color=00C9A7\&center=true\&vCenter=true\&width=600\&lines=Welcome+to+my+GitHub+Profile!;Java+%7C+Python+%7C+JavaScript;React.js+%7C+Spring+Boot+%7C+MySQL;Building+Projects+and+Learning+Every+Day)!" alt="Typing SVG" />
+<p align="center"> 
+<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=00C9A7&center=true&vCenter=true&width=600&lines=Welcome+to+my+GitHub+Profile!;Java+%7C+Python+%7C+JavaScript;React.js+%7C+Spring+Boot+%7C+MySQL;Building+Projects+and+Learning+Every+Day](https://readme-typing-svg.demolab.com?font=Fira+Code\&size=22\&duration=3000\&pause=1000\&color=00C9A7\&center=true\&vCenter=true\&width=600\&lines=Welcome+to+my+GitHub+Profile!;Java+%7C+Python+%7C+JavaScript;React.js+%7C+Spring+Boot+%7C+MySQL;Building+Projects+and+Learning+Every+Day)!" alt="Typing SVG" />
 </p>
 
 ---
@@ -36,7 +36,7 @@
 
 ### Database
 
-\<p>   <img src="[https://skillicons.dev/icons?i=mysql,mongodb,sqlite](https://skillicons.dev/icons?i=mysql,mongodb,sqlite)" /> </p>
+<p>   <img src="[https://skillicons.dev/icons?i=mysql,mongodb,sqlite](https://skillicons.dev/icons?i=mysql,mongodb,sqlite)" /> </p>
 
 ### Tools & Platforms
 
