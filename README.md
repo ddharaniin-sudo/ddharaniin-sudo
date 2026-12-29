@@ -24,37 +24,23 @@
 
 ---
 
-## 🛠️ Technical Skills
-
-### 👨‍💻 Programming Languages
-
-<p>
-  <img src="https://skillicons.dev/icons?i=java,python,javascript,c" alt="Programming Languages" />
-</p>
-
-### 🎨 Frontend Development
-
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,react,bootstrap" alt="Frontend Skills" />
-</p>
-
-### ⚙️ Backend Development
-
-<p>
-  <img src="https://skillicons.dev/icons?i=spring,nodejs,flask" alt="Backend Skills" />
-</p>
-
-### 🗄️ Database Management
-
-<p>
-  <img src="https://skillicons.dev/icons?i=mysql,mongodb,sqlite" alt="Database Skills" />
-</p>
 
 ### 🔧 Tools & Platforms
 
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,idea,postman,docker" alt="Development Tools" />
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=git" width="55" height="55" />
+  &nbsp;&nbsp;&nbsp;
+  <img src="https://skillicons.dev/icons?i=github" width="55" height="55" />
+  &nbsp;&nbsp;&nbsp;
+  <img src="https://skillicons.dev/icons?i=vscode" width="55" height="55" />
+  &nbsp;&nbsp;&nbsp;
+  <img src="https://skillicons.dev/icons?i=idea" width="55" height="55" />
+  &nbsp;&nbsp;&nbsp;
+  <img src="https://skillicons.dev/icons?i=postman" width="55" height="55" />
+  &nbsp;&nbsp;&nbsp;
+  <img src="https://skillicons.dev/icons?i=docker" width="55" height="55" />
 </p>
+
 
 ---
 
@@ -103,26 +89,32 @@ A personal portfolio website showcasing my profile, technical skills and develop
 
 ---
 
+
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=ddharaniin-sudo&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Stats" />
-  <img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=ddharaniin-sudo&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+  <img
+    src="https://github-readme-stats.vercel.app/api?username=ddharaniin-sudo&show_icons=true&theme=tokyonight&hide_border=true"
+    alt="Dharani's GitHub Stats"
+    height="180"
+  />
+  <img
+    src="https://github-readme-streak-stats.herokuapp.com/?user=ddharaniin-sudo&theme=tokyonight&hide_border=true"
+    alt="GitHub Streak"
+    height="180"
+  />
 </p>
 
 <p align="center">
-  <img width="50%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ddharaniin-sudo&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+  <img
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=ddharaniin-sudo&layout=compact&theme=tokyonight&hide_border=true"
+    alt="Top Languages"
+    height="180"
+  />
 </p>
 
 ---
 
-## 🐍 My GitHub Contribution Activity
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/ddharaniin-sudo/ddharaniin-sudo/output/github-contribution-grid-snake.svg" alt="GitHub Contribution Snake Animation" />
-</p>
-
----
 
 ## 🌐 Connect With Me
 
